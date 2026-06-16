@@ -3,7 +3,6 @@ import validUrl from "valid-url";
 import Url from "../models/url.model.js";
 
 export const OriginalURL = async (req, res, next) => {
-  // console.log('OriginalURL REQ', req);
 
   const { originalurl } = req.body;
   const urlIdlength = 8;

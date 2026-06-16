@@ -27,9 +27,9 @@ app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
 });
 
-app.use(PORT, () => {
-    console.log(`Server is running on port ${PORT}`);
-});
+// app.use(PORT, () => {
+//     console.log(`Server is running on port ${PORT}`);
+// });
 
 // --- Note: What each part does ---
 // 1. Import required modules: express (web framework), cors (CORS support), dotenv (environment variables),
